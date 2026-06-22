@@ -102,3 +102,9 @@ Gradient Boosting achieved the lowest prediction error and was selected as the b
 This project demonstrates the complete machine learning workflow for a regression problem. After performing exploratory data analysis, data preprocessing, feature encoding, and model evaluation, **Gradient Boosting** achieved the best predictive performance among the three models based on both Test RMSE and 5-Fold Cross Validation.
 
 The project highlights the importance of comparing multiple regression models and using cross-validation to evaluate their performance before selecting the best model.
+
+---
+
+## 💡 Reflection
+
+This project helped me understand the complete machine learning workflow for a regression problem, including data preprocessing, feature encoding, model training, model evaluation using RMSE and 5-Fold Cross Validation, and comparing multiple regression models to identify the best-performing model.
